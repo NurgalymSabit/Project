@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Нургалым Сабитов — Портфолио</title>
+  <meta name="description" content="Портфолио frontend-разработчика — проекты, навыки, контакты." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="home">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Нургалым Сабитов</a>
+
+      <button class="nav-toggle" aria-label="Открыть меню" id="navToggle">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#about">Обо мне</a></li>
+          <li><a href="#projects">Проекты</a></li>
+          <li><a href="#skills">Навыки</a></li>
+          <li><a href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero container">
+      <div class="hero-info">
+        <h1>Привет! Я <span>Нургалым</span></h1>
+        <p class="lead">Frontend-разработчик. Создаю современные интерфейсы с использованием JavaScript и React.</p>
+
+        <div class="hero-cta">
+          <a class="btn" href="#projects">Мои проекты</a>
+          <a class="btn btn-outline" href="#contact">Связаться</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <img src="img/me.jpg" alt="">
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>Обо мне</h2>
+      <p>Меня зовут Нургалым. Я учусь в университете SDU по направлению CS и развиваюсь как frontend-разработчик.
+        В процессе обучения много внимания уделяю практическим навыкам — созданию веб-приложений, проектной работе
+        и командной разработке. Постоянно улучшаю свои знания в JavaScript, React, Git и современном CSS.
+    </p>
+    </section>
+
+    <section id="projects" class="container projects">
+      <h2>Проекты</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <img src="./img/Project_1.png" alt="">
+          <div class="project-body">
+            <h3>Project One</h3>
+            <p>Лендинг-страница с адаптивной версткой и анимацией.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="./img/Project_2.png" alt="">
+          <div class="project-body">
+            <h3>Project Two</h3>
+            <p>Учебный проект на React с сохранением данных в LocalStorage. Стэк-React, Tailwind CSS</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="./img/Project_3.png" alt="">
+          <div class="project-body">
+            <h3>Project Three</h3>
+            <p>Учебный проект. Работа с Api</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="skills" class="container skills">
+      <h2>Навыки</h2>
+
+      <ul class="skill-list">
+        <li>HTML / CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Git / GitHub</li>
+        <li>REST API</li>
+        <li>Tailwind CSS</li>
+        <li>Адаптивная верстка</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Контакты</h2>
+
+      <p>Email: <a href="mailto:nurasabitov736@gmail.com">
+        nurasabitov736@gmail.com
+      </a></p>
+
+      <form class="contact-form">
+        <label>
+          Имя
+          <input type="text" required>
+        </label>
+
+        <label>
+          Сообщение
+          <textarea required></textarea>
+        </label>
+
+        <button class="btn" type="submit">Отправить</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Нургалым Сабитов</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
